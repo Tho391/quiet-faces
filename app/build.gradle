@@ -1,0 +1,14 @@
+plugins {
+    id 'com.android.application' version '9.1.1'
+}
+
+android {
+    namespace = 'dev.quietfaces.watch'
+    compileSdk = 36
+    defaultConfig {
+        minSdk = 33
+        targetSdk = 36
+        versionCode = 4
+        versionName = '1.3'
+    }
+}

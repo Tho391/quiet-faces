@@ -1,0 +1,13 @@
+.gradle/
+.idea/
+**/build/
+local.properties
+*.iml
+.agents/
+.codex/
+watch-*.png
+routes-screen.png
+new-faces.png
+ride.png
+.DS_Store
+watch5-*.png

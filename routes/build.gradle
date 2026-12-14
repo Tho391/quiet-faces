@@ -1,0 +1,14 @@
+plugins {
+    id 'com.android.application' version '9.1.1'
+}
+
+android {
+    namespace = 'dev.quietfaces.routes'
+    compileSdk = 36
+    defaultConfig {
+        minSdk = 33
+        targetSdk = 36
+        versionCode = 1
+        versionName = '1.0'
+    }
+}
