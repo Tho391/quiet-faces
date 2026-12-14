@@ -1,0 +1,19 @@
+plugins {
+    id 'com.android.application' version '9.1.1'
+}
+
+android {
+    namespace 'dev.quietfaces.phone'
+    compileSdk 36
+    defaultConfig {
+        applicationId 'dev.quietfaces.phone'
+        minSdk 26
+        targetSdk 36
+        versionCode 1
+        versionName '1.0'
+    }
+}
+
+dependencies {
+    implementation 'com.google.android.gms:play-services-wearable:19.0.0'
+}

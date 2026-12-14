@@ -5,7 +5,7 @@ from itertools import count
 import xml.etree.ElementTree as ET
 from catalog import faces, motion, moods
 from art import out, dial, build_assets, animate
-from PIL import Image, ImageOps, ImageEnhance
+from PIL import Image, ImageOps, ImageEnhance, ImageDraw, ImageFont
 from pathlib import Path
 
 E = ET.SubElement
@@ -60,22 +60,38 @@ for key, title, choices in [
     ("gallery", "Canvas art", ["Flow", "Hex", "Ink", "Fold", "Horizon", "Rift"]),
     ("motion", "Motion", ["Still", "Signature"]),
 ]:
+    menu_icon = "setting_" + key
     menu = E(
         settings,
         "ListConfiguration",
         id=key,
         displayName=label(key + "_title", title),
         defaultValue="0",
+        icon=menu_icon,
     )
     for j, name in enumerate(choices):
-        E(menu, "ListOption", id=str(j), displayName=label(key + str(j), name))
+        icon = menu_icon + "_" + str(j)
+        E(menu, "ListOption", id=str(j), displayName=label(key + str(j), name), screenReaderText=key + str(j), icon=icon)
+        img = Image.new("RGB", (180, 180), "#10181d")
+        draw = ImageDraw.Draw(img)
+        draw.ellipse((5, 5, 175, 175), outline="#85ddd5", width=4)
+        font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial Bold.ttf", 24 if len(name) > 12 else 30)
+        words = name.split()
+        lines = [" ".join(words[:2]), " ".join(words[2:])] if len(name) > 14 and len(words) > 2 else [name]
+        for line_no, line in enumerate(lines):
+            draw.text((90, 90 + (line_no - (len(lines)-1)/2)*34), line, fill="white", font=font, anchor="mm")
+        img.save(out / (icon + ".png"))
+        if j == 0:
+            img.save(out / (menu_icon + ".png"))
 E(
     settings,
     "BooleanConfiguration",
     id="low",
     displayName=label("low_title", "Eco at 15 percent"),
     defaultValue="TRUE",
+    icon="setting_low",
 )
+Image.open(out / "setting_power_1.png").save(out / "setting_low.png")
 bitmap = ET.Element("BitmapFonts")
 root.insert(1, bitmap)
 lcd = E(bitmap, "BitmapFont", name="Quartz")
@@ -166,8 +182,8 @@ def data(parent, n):
             "Arc",
             centerX="225",
             centerY="225",
-            width="398" if mint else "388",
-            height="398" if mint else "388",
+            width="430",
+            height="430",
             startAngle="35",
             endAngle="325",
         )

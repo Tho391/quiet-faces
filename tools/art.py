@@ -23,9 +23,35 @@ def polar(r, a, x=225, y=225):
     return x + r * sin(radians(a)), y - r * cos(radians(a))
 
 
+class ScaledDraw:
+    """Draw at higher resolution using coordinates from the 450-pixel design."""
+    def __init__(self, image, scale):
+        self.draw = ImageDraw.Draw(image)
+        self.scale = scale
+
+    def _coords(self, value):
+        if isinstance(value, (tuple, list)):
+            return [self._coords(v) for v in value]
+        return value * self.scale
+
+    def __getattr__(self, name):
+        target = getattr(self.draw, name)
+        def render(coords, *args, **kwargs):
+            if "width" in kwargs:
+                kwargs["width"] *= self.scale
+            if name in ("line", "arc") and len(args) >= 2 and isinstance(args[1], int):
+                args = (args[0], args[1] * self.scale, *args[2:])
+            if "font" in kwargs:
+                original = kwargs["font"]
+                kwargs["font"] = ImageFont.truetype(original.path, original.size * self.scale)
+            return target(self._coords(coords), *args, **kwargs)
+        return render
+
+
 def dial(n):
-    im = Image.new("RGB", (450, 450))
-    p = ImageDraw.Draw(im)
+    scale = 3
+    im = Image.new("RGB", (450 * scale, 450 * scale))
+    p = ScaledDraw(im, scale)
 
     def ring(r, c, w=1, x=225, y=225, start=0, end=360):
         p.arc((x - r, y - r, x + r, y + r), start - 90, end - 90, c, w)
@@ -48,8 +74,8 @@ def dial(n):
         p.rounded_rectangle(coords, r, fill, edge, 2)
 
     if n in ("Apex", "Beacon"):
-        im = Image.open(Path("tools/legacy") / (n.lower() + ".png")).convert("RGB")
-        p = ImageDraw.Draw(im)
+        im = Image.open(Path("tools/legacy") / (n.lower() + ".png")).convert("RGB").resize((450 * scale, 450 * scale), Image.Resampling.LANCZOS)
+        p = ScaledDraw(im, scale)
         p.rectangle((208, 180, 242, 254), "black")
         if n == "Apex":
             p.rectangle((65, 215, 385, 317), "black")
@@ -65,15 +91,15 @@ def dial(n):
         box((82, 238, 368, 309), 18, "#10202D")
         p.line((101, 256, 101, 291), "#82DCFF", 5)
     elif n == "Endurance":
-        ring(201, "#20353C", 14, start=34, end=326)
+        ring(215, "#20353C", 14, start=34, end=326)
         label(225, 303, "P O W E R")
     elif n == "Reserve":
         for j in range(20):
             p.rectangle((86 + j * 14, 241, 96 + j * 14, 268), "#393327")
         label(125, 294, "CELL", "#FFCB55")
     elif n == "Mint":
-        ticks(80, 190, "#6F8740")
-        ring(203, "#222B16", 7, start=35, end=325)
+        ticks(80, 208, "#6F8740")
+        ring(219, "#222B16", 7, start=35, end=325)
     elif n == "Pulse":
         for j in range(4):
             ring(
@@ -156,10 +182,10 @@ def dial(n):
                 1,
             )
         for row in range(200, 304):
-            strip = im.crop((0, row, 450, row + 1))
+            strip = im.crop((0, row * scale, 450 * scale, (row + 1) * scale))
             im.paste(
                 ImageEnhance.Brightness(strip).enhance(max(0.07, 1 - (row - 200) / 45)),
-                (0, row),
+                (0, row * scale),
             )
     elif n == "Heritage":
         for j in range(72):
@@ -174,8 +200,8 @@ def dial(n):
                 ],
                 "#231F16",
             )
-        ring(210, "#AD9561", 2, start=14, end=346)
-        ticks(60, 203, "#E3CB9C")
+        ring(218, "#AD9561", 2, start=14, end=346)
+        ticks(60, 211, "#E3CB9C")
         for j, t in enumerate("I II III IV V VI VII VIII IX X XI".split(), 1):
             p.text(polar(173, j * 30), t, "#DBC490", font(19, "serif"), anchor="mm")
     elif n == "Retro":
@@ -299,9 +325,43 @@ def dial(n):
                 "#675640",
                 2,
             )
-        ring(192, "#504535", 1, start=19, end=341)
+        ring(216, "#504535", 1, start=19, end=341)
+    # Delicate, face-specific finish in areas outside the primary time and slots.
+    if n in ("Noir", "Stack", "Agenda", "Reserve", "Pulse", "Momentum",
+             "Terminal", "Matrix", "Retro", "Monolith", "Fragment", "Rhythm"):
+        accent = {
+            "Noir": "#665A43", "Stack": "#33505A", "Agenda": "#3A6574",
+            "Reserve": "#695633", "Pulse": "#6C3C39", "Momentum": "#3D635C",
+            "Terminal": "#426140", "Matrix": "#315563", "Retro": "#486454",
+            "Monolith": "#665D4B", "Fragment": "#426777", "Rhythm": "#365965",
+        }[n]
+        # Short engraved radial strokes retain clear space for the system indicator.
+        for side in (-1, 1):
+            for j in range(7):
+                y = 180 + j * 15
+                x = 30 + abs(j - 3) * 2 if side < 0 else 420 - abs(j - 3) * 2
+                p.line((x, y, x + side * 7, y), fill=accent, width=1 if j % 3 else 2)
+    if n == "Prism":
+        # Facet edges make the optical object feel solid at watch scale.
+        p.polygon([(98, 158), (194, 104), (347, 151), (276, 215), (157, 209)],
+                  outline="#A0E5F0", width=2)
+        for point in [(194, 104), (347, 151), (276, 215), (157, 209), (98, 158)]:
+            p.line((225, 159, *point), fill="#628C9E", width=1)
+    if n == "Apex":
+        for j in range(3):
+            p.line([(55 + k, 178 + 8*j - 14*sin(k/37+j/2)) for k in range(340)],
+                   fill="#524634", width=1)
+    if n == "Astral":
+        for angle in (45, 135, 225, 315):
+            a = polar(207, angle)
+            b = polar(216, angle)
+            p.line((a, b), fill="#AD956A", width=2)
+    if n == "Heritage":
+        ring(190, "#65563E", 1, start=14, end=346)
+    if n == "Titan":
+        ring(174, "#3E4951", 1, start=20, end=340)
     p.rectangle((180, 0, 270, 52), "black")
-    return im
+    return im.resize((450, 450), Image.Resampling.LANCZOS)
 
 
 def build_assets():

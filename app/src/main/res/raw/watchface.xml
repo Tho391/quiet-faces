@@ -49,45 +49,45 @@
     </ColorConfiguration>
     <BooleanConfiguration id="ride" displayName="ride_setting" defaultValue="FALSE" icon="choice_ride" />
     <BooleanConfiguration id="night" displayName="night_setting" defaultValue="FALSE" icon="choice_night" />
-    <ListConfiguration id="power" displayName="power_title" defaultValue="0">
-      <ListOption id="0" displayName="power0" />
-      <ListOption id="1" displayName="power1" />
-      <ListOption id="2" displayName="power2" />
+    <ListConfiguration id="power" displayName="power_title" defaultValue="0" icon="setting_power">
+      <ListOption id="0" displayName="power0" screenReaderText="power0" icon="setting_power_0" />
+      <ListOption id="1" displayName="power1" screenReaderText="power1" icon="setting_power_1" />
+      <ListOption id="2" displayName="power2" screenReaderText="power2" icon="setting_power_2" />
     </ListConfiguration>
-    <ListConfiguration id="density" displayName="density_title" defaultValue="0">
-      <ListOption id="0" displayName="density0" />
-      <ListOption id="1" displayName="density1" />
-      <ListOption id="2" displayName="density2" />
+    <ListConfiguration id="density" displayName="density_title" defaultValue="0" icon="setting_density">
+      <ListOption id="0" displayName="density0" screenReaderText="density0" icon="setting_density_0" />
+      <ListOption id="1" displayName="density1" screenReaderText="density1" icon="setting_density_1" />
+      <ListOption id="2" displayName="density2" screenReaderText="density2" icon="setting_density_2" />
     </ListConfiguration>
-    <ListConfiguration id="aod" displayName="aod_title" defaultValue="0">
-      <ListOption id="0" displayName="aod0" />
-      <ListOption id="1" displayName="aod1" />
-      <ListOption id="2" displayName="aod2" />
+    <ListConfiguration id="aod" displayName="aod_title" defaultValue="0" icon="setting_aod">
+      <ListOption id="0" displayName="aod0" screenReaderText="aod0" icon="setting_aod_0" />
+      <ListOption id="1" displayName="aod1" screenReaderText="aod1" icon="setting_aod_1" />
+      <ListOption id="2" displayName="aod2" screenReaderText="aod2" icon="setting_aod_2" />
     </ListConfiguration>
-    <ListConfiguration id="light" displayName="light_title" defaultValue="0">
-      <ListOption id="0" displayName="light0" />
-      <ListOption id="1" displayName="light1" />
+    <ListConfiguration id="light" displayName="light_title" defaultValue="0" icon="setting_light">
+      <ListOption id="0" displayName="light0" screenReaderText="light0" icon="setting_light_0" />
+      <ListOption id="1" displayName="light1" screenReaderText="light1" icon="setting_light_1" />
     </ListConfiguration>
-    <ListConfiguration id="city" displayName="city_title" defaultValue="0">
-      <ListOption id="0" displayName="city0" />
-      <ListOption id="1" displayName="city1" />
-      <ListOption id="2" displayName="city2" />
-      <ListOption id="3" displayName="city3" />
-      <ListOption id="4" displayName="city4" />
+    <ListConfiguration id="city" displayName="city_title" defaultValue="0" icon="setting_city">
+      <ListOption id="0" displayName="city0" screenReaderText="city0" icon="setting_city_0" />
+      <ListOption id="1" displayName="city1" screenReaderText="city1" icon="setting_city_1" />
+      <ListOption id="2" displayName="city2" screenReaderText="city2" icon="setting_city_2" />
+      <ListOption id="3" displayName="city3" screenReaderText="city3" icon="setting_city_3" />
+      <ListOption id="4" displayName="city4" screenReaderText="city4" icon="setting_city_4" />
     </ListConfiguration>
-    <ListConfiguration id="gallery" displayName="gallery_title" defaultValue="0">
-      <ListOption id="0" displayName="gallery0" />
-      <ListOption id="1" displayName="gallery1" />
-      <ListOption id="2" displayName="gallery2" />
-      <ListOption id="3" displayName="gallery3" />
-      <ListOption id="4" displayName="gallery4" />
-      <ListOption id="5" displayName="gallery5" />
+    <ListConfiguration id="gallery" displayName="gallery_title" defaultValue="0" icon="setting_gallery">
+      <ListOption id="0" displayName="gallery0" screenReaderText="gallery0" icon="setting_gallery_0" />
+      <ListOption id="1" displayName="gallery1" screenReaderText="gallery1" icon="setting_gallery_1" />
+      <ListOption id="2" displayName="gallery2" screenReaderText="gallery2" icon="setting_gallery_2" />
+      <ListOption id="3" displayName="gallery3" screenReaderText="gallery3" icon="setting_gallery_3" />
+      <ListOption id="4" displayName="gallery4" screenReaderText="gallery4" icon="setting_gallery_4" />
+      <ListOption id="5" displayName="gallery5" screenReaderText="gallery5" icon="setting_gallery_5" />
     </ListConfiguration>
-    <ListConfiguration id="motion" displayName="motion_title" defaultValue="0">
-      <ListOption id="0" displayName="motion0" />
-      <ListOption id="1" displayName="motion1" />
+    <ListConfiguration id="motion" displayName="motion_title" defaultValue="0" icon="setting_motion">
+      <ListOption id="0" displayName="motion0" screenReaderText="motion0" icon="setting_motion_0" />
+      <ListOption id="1" displayName="motion1" screenReaderText="motion1" icon="setting_motion_1" />
     </ListConfiguration>
-    <BooleanConfiguration id="low" displayName="low_title" defaultValue="TRUE" />
+    <BooleanConfiguration id="low" displayName="low_title" defaultValue="TRUE" icon="setting_low" />
   </UserConfigurations>
   <BitmapFonts>
     <BitmapFont name="Quartz">
@@ -354,7 +354,7 @@
                   </Default>
                 </Condition>
                 <PartDraw x="0" y="0" width="450" height="450">
-                  <Arc centerX="225" centerY="225" width="388" height="388" startAngle="35" endAngle="325">
+                  <Arc centerX="225" centerY="225" width="430" height="430" startAngle="35" endAngle="325">
                     <Stroke color="#74E3DD" thickness="14" />
                     <Transform target="endAngle" value="35 + 2.9 * [BATTERY_PERCENT]" />
                   </Arc>
@@ -800,7 +800,7 @@
                   </Default>
                 </Condition>
                 <PartDraw x="0" y="0" width="450" height="450">
-                  <Arc centerX="225" centerY="225" width="398" height="398" startAngle="35" endAngle="325">
+                  <Arc centerX="225" centerY="225" width="430" height="430" startAngle="35" endAngle="325">
                     <Stroke color="#DEFF69" thickness="7" />
                     <Transform target="endAngle" value="35 + 2.9 * clamp([STEP_PERCENT], 0, 100)" />
                   </Arc>
@@ -3544,9 +3544,9 @@
                     </Expressions>
                     <Compare expression="rule249">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="137" width="450" height="162">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="129" width="450" height="178">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="serif" weight="NORMAL" width="NORMAL" size="108" color="[CONFIGURATION.ink.0]" />
+                          <Font family="serif" weight="NORMAL" width="NORMAL" size="119" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3574,9 +3574,9 @@
                     </Expressions>
                     <Compare expression="rule251">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="132">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="107" width="450" height="145">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="97" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3587,9 +3587,9 @@
                     </Expressions>
                     <Compare expression="rule252">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="106" width="450" height="114">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="100" width="450" height="126">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="76" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="84" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3600,9 +3600,9 @@
                     </Expressions>
                     <Compare expression="rule253">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="167" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="161" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3613,9 +3613,9 @@
                     </Expressions>
                     <Compare expression="rule254">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="138">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="107" width="450" height="151">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="92" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="101" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3626,9 +3626,9 @@
                     </Expressions>
                     <Compare expression="rule255">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="126" width="450" height="165">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="118" width="450" height="180">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="110" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="120" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3639,9 +3639,9 @@
                     </Expressions>
                     <Compare expression="rule256">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="112" width="450" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="106" width="450" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="82" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="90" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3652,9 +3652,9 @@
                     </Expressions>
                     <Compare expression="rule257">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="109" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="103" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3665,9 +3665,9 @@
                     </Expressions>
                     <Compare expression="rule258">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="182" width="450" height="142">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="175" width="450" height="157">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="95" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="105" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3678,9 +3678,9 @@
                     </Expressions>
                     <Compare expression="rule259">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="195" width="400" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="189" width="400" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="82" color="[CONFIGURATION.ink.2]" />
+                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="90" color="[CONFIGURATION.ink.2]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3691,9 +3691,9 @@
                     </Expressions>
                     <Compare expression="rule260">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="120">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="147" width="450" height="132">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="80" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3721,9 +3721,9 @@
                     </Expressions>
                     <Compare expression="rule262">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="154" width="444" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="148" width="444" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="monospace" weight="NORMAL" width="NORMAL" size="82" color="[CONFIGURATION.ink.3]" />
+                          <Font family="monospace" weight="NORMAL" width="NORMAL" size="90" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3734,9 +3734,9 @@
                     </Expressions>
                     <Compare expression="rule263">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="141" width="450" height="135">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="134" width="450" height="148">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="90" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="99" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3747,9 +3747,9 @@
                     </Expressions>
                     <Compare expression="rule264">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="205" width="420" height="114">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="199" width="420" height="126">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="76" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="84" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3772,9 +3772,9 @@
                     </Expressions>
                     <Compare expression="rule266">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="145" width="450" height="147">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="137" width="450" height="162">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <BitmapFont family="Quartz" size="98" color="[CONFIGURATION.ink.3]" />
+                          <BitmapFont family="Quartz" size="108" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3785,9 +3785,9 @@
                     </Expressions>
                     <Compare expression="rule267">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="146" width="450" height="120">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="140" width="450" height="132">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="serif" weight="NORMAL" width="NORMAL" size="80" color="[CONFIGURATION.ink.0]" />
+                          <Font family="serif" weight="NORMAL" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3798,9 +3798,9 @@
                     </Expressions>
                     <Compare expression="rule268">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="193" width="450" height="130">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="186" width="450" height="144">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="87" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="96" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3811,9 +3811,9 @@
                     </Expressions>
                     <Compare expression="rule269">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="223" width="450" height="105">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="218" width="450" height="115">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="serif" weight="NORMAL" width="NORMAL" size="70" color="[CONFIGURATION.ink.0]" />
+                          <Font family="serif" weight="NORMAL" width="NORMAL" size="77" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3875,9 +3875,9 @@
                     </Expressions>
                     <Compare expression="rule273">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="226" width="450" height="96">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="222" width="450" height="105">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="serif" weight="NORMAL" width="NORMAL" size="64" color="[CONFIGURATION.ink.0]" />
+                          <Font family="serif" weight="NORMAL" width="NORMAL" size="70" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3888,9 +3888,9 @@
                     </Expressions>
                     <Compare expression="rule274">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="159" width="450" height="126">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="138">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="84" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="92" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3901,9 +3901,9 @@
                     </Expressions>
                     <Compare expression="rule275">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="115" width="450" height="136">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="108" width="450" height="150">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="91" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="100" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3914,9 +3914,9 @@
                     </Expressions>
                     <Compare expression="rule276">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="147" width="450" height="150">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="140" width="450" height="165">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="100" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="110" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3927,9 +3927,9 @@
                     </Expressions>
                     <Compare expression="rule277">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="208" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="202" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3940,9 +3940,9 @@
                     </Expressions>
                     <Compare expression="rule278">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="144" width="450" height="124">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="138" width="450" height="136">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="serif" weight="NORMAL" width="NORMAL" size="83" color="[CONFIGURATION.ink.4]" />
+                          <Font family="serif" weight="NORMAL" width="NORMAL" size="91" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -3972,9 +3972,9 @@
                     </Expressions>
                     <Compare expression="rule280">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="137" width="450" height="162">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="129" width="450" height="178">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="serif" weight="NORMAL" width="NORMAL" size="108" color="[CONFIGURATION.ink.0]" />
+                          <Font family="serif" weight="NORMAL" width="NORMAL" size="119" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4002,9 +4002,9 @@
                     </Expressions>
                     <Compare expression="rule282">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="132">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="107" width="450" height="145">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="97" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4015,9 +4015,9 @@
                     </Expressions>
                     <Compare expression="rule283">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="106" width="450" height="114">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="100" width="450" height="126">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="76" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="84" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4028,9 +4028,9 @@
                     </Expressions>
                     <Compare expression="rule284">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="167" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="161" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4041,9 +4041,9 @@
                     </Expressions>
                     <Compare expression="rule285">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="138">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="107" width="450" height="151">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="92" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="101" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4054,9 +4054,9 @@
                     </Expressions>
                     <Compare expression="rule286">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="126" width="450" height="165">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="118" width="450" height="180">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="110" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="120" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4067,9 +4067,9 @@
                     </Expressions>
                     <Compare expression="rule287">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="112" width="450" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="106" width="450" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="82" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="90" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4080,9 +4080,9 @@
                     </Expressions>
                     <Compare expression="rule288">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="109" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="103" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4093,9 +4093,9 @@
                     </Expressions>
                     <Compare expression="rule289">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="182" width="450" height="142">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="175" width="450" height="157">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="95" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="105" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4106,9 +4106,9 @@
                     </Expressions>
                     <Compare expression="rule290">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="195" width="400" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="189" width="400" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="82" color="[CONFIGURATION.ink.2]" />
+                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="90" color="[CONFIGURATION.ink.2]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4119,9 +4119,9 @@
                     </Expressions>
                     <Compare expression="rule291">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="120">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="147" width="450" height="132">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="80" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4149,9 +4149,9 @@
                     </Expressions>
                     <Compare expression="rule293">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="154" width="444" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="148" width="444" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="monospace" weight="NORMAL" width="NORMAL" size="82" color="[CONFIGURATION.ink.3]" />
+                          <Font family="monospace" weight="NORMAL" width="NORMAL" size="90" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4162,9 +4162,9 @@
                     </Expressions>
                     <Compare expression="rule294">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="141" width="450" height="135">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="134" width="450" height="148">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="90" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="99" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4175,9 +4175,9 @@
                     </Expressions>
                     <Compare expression="rule295">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="205" width="420" height="114">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="199" width="420" height="126">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="76" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="84" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4200,9 +4200,9 @@
                     </Expressions>
                     <Compare expression="rule297">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="145" width="450" height="147">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="137" width="450" height="162">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <BitmapFont family="Quartz" size="98" color="[CONFIGURATION.ink.3]" />
+                          <BitmapFont family="Quartz" size="108" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4213,9 +4213,9 @@
                     </Expressions>
                     <Compare expression="rule298">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="146" width="450" height="120">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="140" width="450" height="132">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="serif" weight="NORMAL" width="NORMAL" size="80" color="[CONFIGURATION.ink.0]" />
+                          <Font family="serif" weight="NORMAL" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4226,9 +4226,9 @@
                     </Expressions>
                     <Compare expression="rule299">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="193" width="450" height="130">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="186" width="450" height="144">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="87" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="96" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4239,9 +4239,9 @@
                     </Expressions>
                     <Compare expression="rule300">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="223" width="450" height="105">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="218" width="450" height="115">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="serif" weight="NORMAL" width="NORMAL" size="70" color="[CONFIGURATION.ink.0]" />
+                          <Font family="serif" weight="NORMAL" width="NORMAL" size="77" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4303,9 +4303,9 @@
                     </Expressions>
                     <Compare expression="rule304">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="226" width="450" height="96">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="222" width="450" height="105">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="serif" weight="NORMAL" width="NORMAL" size="64" color="[CONFIGURATION.ink.0]" />
+                          <Font family="serif" weight="NORMAL" width="NORMAL" size="70" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4316,9 +4316,9 @@
                     </Expressions>
                     <Compare expression="rule305">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="159" width="450" height="126">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="138">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="84" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="92" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4329,9 +4329,9 @@
                     </Expressions>
                     <Compare expression="rule306">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="115" width="450" height="136">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="108" width="450" height="150">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="91" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="NORMAL" width="NORMAL" size="100" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4342,9 +4342,9 @@
                     </Expressions>
                     <Compare expression="rule307">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="147" width="450" height="150">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="140" width="450" height="165">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="100" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="110" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4355,9 +4355,9 @@
                     </Expressions>
                     <Compare expression="rule308">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="208" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="202" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4368,9 +4368,9 @@
                     </Expressions>
                     <Compare expression="rule309">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="144" width="450" height="124">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="138" width="450" height="136">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="serif" weight="NORMAL" width="NORMAL" size="83" color="[CONFIGURATION.ink.4]" />
+                          <Font family="serif" weight="NORMAL" width="NORMAL" size="91" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4407,9 +4407,9 @@
                     </Expressions>
                     <Compare expression="rule312">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="137" width="450" height="162">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="129" width="450" height="178">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="108" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="119" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4437,9 +4437,9 @@
                     </Expressions>
                     <Compare expression="rule314">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="132">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="107" width="450" height="145">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="97" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4450,9 +4450,9 @@
                     </Expressions>
                     <Compare expression="rule315">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="106" width="450" height="114">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="100" width="450" height="126">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="76" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="84" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4463,9 +4463,9 @@
                     </Expressions>
                     <Compare expression="rule316">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="167" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="161" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4476,9 +4476,9 @@
                     </Expressions>
                     <Compare expression="rule317">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="138">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="107" width="450" height="151">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="92" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="101" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4489,9 +4489,9 @@
                     </Expressions>
                     <Compare expression="rule318">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="126" width="450" height="165">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="118" width="450" height="180">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="110" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="120" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4502,9 +4502,9 @@
                     </Expressions>
                     <Compare expression="rule319">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="112" width="450" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="106" width="450" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="82" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="90" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4515,9 +4515,9 @@
                     </Expressions>
                     <Compare expression="rule320">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="109" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="103" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4528,9 +4528,9 @@
                     </Expressions>
                     <Compare expression="rule321">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="182" width="450" height="142">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="175" width="450" height="157">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="95" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="105" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4541,9 +4541,9 @@
                     </Expressions>
                     <Compare expression="rule322">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="195" width="400" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="189" width="400" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="82" color="[CONFIGURATION.ink.2]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="90" color="[CONFIGURATION.ink.2]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4554,9 +4554,9 @@
                     </Expressions>
                     <Compare expression="rule323">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="120">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="147" width="450" height="132">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="80" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4584,9 +4584,9 @@
                     </Expressions>
                     <Compare expression="rule325">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="154" width="444" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="148" width="444" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="82" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="90" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4597,9 +4597,9 @@
                     </Expressions>
                     <Compare expression="rule326">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="141" width="450" height="135">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="134" width="450" height="148">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="90" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="99" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4610,9 +4610,9 @@
                     </Expressions>
                     <Compare expression="rule327">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="205" width="420" height="114">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="199" width="420" height="126">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="76" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="84" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4635,9 +4635,9 @@
                     </Expressions>
                     <Compare expression="rule329">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="145" width="450" height="147">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="137" width="450" height="162">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="98" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="108" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4648,9 +4648,9 @@
                     </Expressions>
                     <Compare expression="rule330">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="146" width="450" height="120">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="140" width="450" height="132">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="80" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4661,9 +4661,9 @@
                     </Expressions>
                     <Compare expression="rule331">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="193" width="450" height="130">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="186" width="450" height="144">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="87" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="96" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4674,9 +4674,9 @@
                     </Expressions>
                     <Compare expression="rule332">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="223" width="450" height="105">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="218" width="450" height="115">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="70" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="77" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4738,9 +4738,9 @@
                     </Expressions>
                     <Compare expression="rule336">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="226" width="450" height="96">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="222" width="450" height="105">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="64" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="70" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4751,9 +4751,9 @@
                     </Expressions>
                     <Compare expression="rule337">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="159" width="450" height="126">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="138">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="84" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="92" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4764,9 +4764,9 @@
                     </Expressions>
                     <Compare expression="rule338">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="115" width="450" height="136">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="108" width="450" height="150">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="91" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="100" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4777,9 +4777,9 @@
                     </Expressions>
                     <Compare expression="rule339">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="147" width="450" height="150">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="140" width="450" height="165">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="100" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="110" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4790,9 +4790,9 @@
                     </Expressions>
                     <Compare expression="rule340">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="208" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="202" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4803,9 +4803,9 @@
                     </Expressions>
                     <Compare expression="rule341">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="144" width="450" height="124">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="138" width="450" height="136">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="83" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="91" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4835,9 +4835,9 @@
                     </Expressions>
                     <Compare expression="rule343">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="137" width="450" height="162">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="129" width="450" height="178">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="108" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="119" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4865,9 +4865,9 @@
                     </Expressions>
                     <Compare expression="rule345">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="132">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="107" width="450" height="145">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="97" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4878,9 +4878,9 @@
                     </Expressions>
                     <Compare expression="rule346">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="106" width="450" height="114">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="100" width="450" height="126">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="76" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="84" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4891,9 +4891,9 @@
                     </Expressions>
                     <Compare expression="rule347">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="167" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="161" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4904,9 +4904,9 @@
                     </Expressions>
                     <Compare expression="rule348">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="138">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="107" width="450" height="151">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="92" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="101" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4917,9 +4917,9 @@
                     </Expressions>
                     <Compare expression="rule349">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="126" width="450" height="165">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="118" width="450" height="180">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="110" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="120" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4930,9 +4930,9 @@
                     </Expressions>
                     <Compare expression="rule350">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="112" width="450" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="106" width="450" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="82" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="90" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4943,9 +4943,9 @@
                     </Expressions>
                     <Compare expression="rule351">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="109" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="103" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4956,9 +4956,9 @@
                     </Expressions>
                     <Compare expression="rule352">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="182" width="450" height="142">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="175" width="450" height="157">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="95" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="105" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4969,9 +4969,9 @@
                     </Expressions>
                     <Compare expression="rule353">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="195" width="400" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="189" width="400" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="82" color="[CONFIGURATION.ink.2]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="90" color="[CONFIGURATION.ink.2]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -4982,9 +4982,9 @@
                     </Expressions>
                     <Compare expression="rule354">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="120">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="147" width="450" height="132">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="80" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5012,9 +5012,9 @@
                     </Expressions>
                     <Compare expression="rule356">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="154" width="444" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="148" width="444" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="82" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="90" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5025,9 +5025,9 @@
                     </Expressions>
                     <Compare expression="rule357">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="141" width="450" height="135">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="134" width="450" height="148">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="90" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="99" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5038,9 +5038,9 @@
                     </Expressions>
                     <Compare expression="rule358">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="205" width="420" height="114">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="199" width="420" height="126">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="76" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="84" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5063,9 +5063,9 @@
                     </Expressions>
                     <Compare expression="rule360">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="145" width="450" height="147">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="137" width="450" height="162">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="98" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="108" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5076,9 +5076,9 @@
                     </Expressions>
                     <Compare expression="rule361">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="146" width="450" height="120">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="140" width="450" height="132">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="80" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5089,9 +5089,9 @@
                     </Expressions>
                     <Compare expression="rule362">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="193" width="450" height="130">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="186" width="450" height="144">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="87" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="96" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5102,9 +5102,9 @@
                     </Expressions>
                     <Compare expression="rule363">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="223" width="450" height="105">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="218" width="450" height="115">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="70" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="77" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5166,9 +5166,9 @@
                     </Expressions>
                     <Compare expression="rule367">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="226" width="450" height="96">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="222" width="450" height="105">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="64" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="70" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5179,9 +5179,9 @@
                     </Expressions>
                     <Compare expression="rule368">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="159" width="450" height="126">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="138">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="84" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="92" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5192,9 +5192,9 @@
                     </Expressions>
                     <Compare expression="rule369">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="115" width="450" height="136">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="108" width="450" height="150">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="91" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="100" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5205,9 +5205,9 @@
                     </Expressions>
                     <Compare expression="rule370">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="147" width="450" height="150">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="140" width="450" height="165">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="100" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="110" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5218,9 +5218,9 @@
                     </Expressions>
                     <Compare expression="rule371">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="208" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="202" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5231,9 +5231,9 @@
                     </Expressions>
                     <Compare expression="rule372">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="144" width="450" height="124">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="138" width="450" height="136">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="83" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="NORMAL" size="91" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5270,9 +5270,9 @@
                     </Expressions>
                     <Compare expression="rule375">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="137" width="450" height="162">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="129" width="450" height="178">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="108" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="119" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5300,9 +5300,9 @@
                     </Expressions>
                     <Compare expression="rule377">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="132">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="107" width="450" height="145">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="97" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5313,9 +5313,9 @@
                     </Expressions>
                     <Compare expression="rule378">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="106" width="450" height="114">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="100" width="450" height="126">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="76" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="84" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5326,9 +5326,9 @@
                     </Expressions>
                     <Compare expression="rule379">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="167" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="161" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5339,9 +5339,9 @@
                     </Expressions>
                     <Compare expression="rule380">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="138">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="107" width="450" height="151">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="92" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="101" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5352,9 +5352,9 @@
                     </Expressions>
                     <Compare expression="rule381">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="126" width="450" height="165">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="118" width="450" height="180">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="110" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="120" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5365,9 +5365,9 @@
                     </Expressions>
                     <Compare expression="rule382">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="112" width="450" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="106" width="450" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="82" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="90" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5378,9 +5378,9 @@
                     </Expressions>
                     <Compare expression="rule383">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="109" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="103" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5391,9 +5391,9 @@
                     </Expressions>
                     <Compare expression="rule384">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="182" width="450" height="142">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="175" width="450" height="157">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="95" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="105" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5404,9 +5404,9 @@
                     </Expressions>
                     <Compare expression="rule385">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="195" width="400" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="189" width="400" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="82" color="[CONFIGURATION.ink.2]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="90" color="[CONFIGURATION.ink.2]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5417,9 +5417,9 @@
                     </Expressions>
                     <Compare expression="rule386">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="120">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="147" width="450" height="132">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="80" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5447,9 +5447,9 @@
                     </Expressions>
                     <Compare expression="rule388">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="154" width="444" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="148" width="444" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="82" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="90" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5460,9 +5460,9 @@
                     </Expressions>
                     <Compare expression="rule389">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="141" width="450" height="135">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="134" width="450" height="148">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="90" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="99" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5473,9 +5473,9 @@
                     </Expressions>
                     <Compare expression="rule390">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="205" width="420" height="114">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="199" width="420" height="126">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="76" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="84" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5498,9 +5498,9 @@
                     </Expressions>
                     <Compare expression="rule392">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="145" width="450" height="147">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="137" width="450" height="162">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="98" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="108" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5511,9 +5511,9 @@
                     </Expressions>
                     <Compare expression="rule393">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="146" width="450" height="120">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="140" width="450" height="132">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="80" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5524,9 +5524,9 @@
                     </Expressions>
                     <Compare expression="rule394">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="193" width="450" height="130">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="186" width="450" height="144">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="87" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="96" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5537,9 +5537,9 @@
                     </Expressions>
                     <Compare expression="rule395">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="223" width="450" height="105">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="218" width="450" height="115">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="70" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="77" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5601,9 +5601,9 @@
                     </Expressions>
                     <Compare expression="rule399">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="226" width="450" height="96">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="222" width="450" height="105">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="64" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="70" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5614,9 +5614,9 @@
                     </Expressions>
                     <Compare expression="rule400">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="159" width="450" height="126">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="138">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="84" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="92" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5627,9 +5627,9 @@
                     </Expressions>
                     <Compare expression="rule401">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="115" width="450" height="136">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="108" width="450" height="150">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="91" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="100" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5640,9 +5640,9 @@
                     </Expressions>
                     <Compare expression="rule402">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="147" width="450" height="150">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="140" width="450" height="165">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="100" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="110" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5653,9 +5653,9 @@
                     </Expressions>
                     <Compare expression="rule403">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="208" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="202" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5666,9 +5666,9 @@
                     </Expressions>
                     <Compare expression="rule404">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="144" width="450" height="124">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="138" width="450" height="136">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="83" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="91" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5698,9 +5698,9 @@
                     </Expressions>
                     <Compare expression="rule406">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="137" width="450" height="162">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="129" width="450" height="178">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="108" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="119" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5728,9 +5728,9 @@
                     </Expressions>
                     <Compare expression="rule408">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="132">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="107" width="450" height="145">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="97" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5741,9 +5741,9 @@
                     </Expressions>
                     <Compare expression="rule409">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="106" width="450" height="114">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="100" width="450" height="126">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="76" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="84" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5754,9 +5754,9 @@
                     </Expressions>
                     <Compare expression="rule410">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="167" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="161" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5767,9 +5767,9 @@
                     </Expressions>
                     <Compare expression="rule411">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="138">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="107" width="450" height="151">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="92" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="101" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5780,9 +5780,9 @@
                     </Expressions>
                     <Compare expression="rule412">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="126" width="450" height="165">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="118" width="450" height="180">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="110" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="120" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5793,9 +5793,9 @@
                     </Expressions>
                     <Compare expression="rule413">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="112" width="450" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="106" width="450" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="82" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="90" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5806,9 +5806,9 @@
                     </Expressions>
                     <Compare expression="rule414">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="109" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="103" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5819,9 +5819,9 @@
                     </Expressions>
                     <Compare expression="rule415">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="182" width="450" height="142">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="175" width="450" height="157">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="95" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="105" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5832,9 +5832,9 @@
                     </Expressions>
                     <Compare expression="rule416">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="195" width="400" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="189" width="400" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="82" color="[CONFIGURATION.ink.2]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="90" color="[CONFIGURATION.ink.2]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5845,9 +5845,9 @@
                     </Expressions>
                     <Compare expression="rule417">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="120">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="147" width="450" height="132">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="80" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5875,9 +5875,9 @@
                     </Expressions>
                     <Compare expression="rule419">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="154" width="444" height="123">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="148" width="444" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="82" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="90" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5888,9 +5888,9 @@
                     </Expressions>
                     <Compare expression="rule420">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="141" width="450" height="135">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="134" width="450" height="148">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="90" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="99" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5901,9 +5901,9 @@
                     </Expressions>
                     <Compare expression="rule421">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="205" width="420" height="114">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="199" width="420" height="126">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="76" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="84" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5926,9 +5926,9 @@
                     </Expressions>
                     <Compare expression="rule423">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="145" width="450" height="147">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="137" width="450" height="162">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="98" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="108" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5939,9 +5939,9 @@
                     </Expressions>
                     <Compare expression="rule424">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="146" width="450" height="120">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="140" width="450" height="132">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="80" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="88" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5952,9 +5952,9 @@
                     </Expressions>
                     <Compare expression="rule425">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="193" width="450" height="130">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="186" width="450" height="144">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="87" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="96" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -5965,9 +5965,9 @@
                     </Expressions>
                     <Compare expression="rule426">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="223" width="450" height="105">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="218" width="450" height="115">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="70" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="77" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6029,9 +6029,9 @@
                     </Expressions>
                     <Compare expression="rule430">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="226" width="450" height="96">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="222" width="450" height="105">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="64" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="70" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6042,9 +6042,9 @@
                     </Expressions>
                     <Compare expression="rule431">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="159" width="450" height="126">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="138">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="84" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="92" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6055,9 +6055,9 @@
                     </Expressions>
                     <Compare expression="rule432">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="115" width="450" height="136">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="108" width="450" height="150">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="91" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="100" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6068,9 +6068,9 @@
                     </Expressions>
                     <Compare expression="rule433">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="147" width="450" height="150">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="140" width="450" height="165">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="100" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="110" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6081,9 +6081,9 @@
                     </Expressions>
                     <Compare expression="rule434">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="208" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="202" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6094,9 +6094,9 @@
                     </Expressions>
                     <Compare expression="rule435">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="144" width="450" height="124">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="138" width="450" height="136">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="83" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="LIGHT" width="NORMAL" size="91" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6133,9 +6133,9 @@
                     </Expressions>
                     <Compare expression="rule438">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="149" width="450" height="138">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="142" width="450" height="153">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="92" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="102" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6163,9 +6163,9 @@
                     </Expressions>
                     <Compare expression="rule440">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="123" width="450" height="112">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="117" width="450" height="124">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="75" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="83" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6176,9 +6176,9 @@
                     </Expressions>
                     <Compare expression="rule441">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="115" width="450" height="97">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="109" width="450" height="108">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="65" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="72" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6189,9 +6189,9 @@
                     </Expressions>
                     <Compare expression="rule442">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="175" width="450" height="100">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="171" width="450" height="109">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="67" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="73" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6202,9 +6202,9 @@
                     </Expressions>
                     <Compare expression="rule443">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="123" width="450" height="118">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="118" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="79" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6215,9 +6215,9 @@
                     </Expressions>
                     <Compare expression="rule444">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="138" width="450" height="141">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="131" width="450" height="154">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="94" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="103" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6228,9 +6228,9 @@
                     </Expressions>
                     <Compare expression="rule445">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="121" width="450" height="105">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="116" width="450" height="115">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="70" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="77" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6241,9 +6241,9 @@
                     </Expressions>
                     <Compare expression="rule446">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="117" width="450" height="100">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="109">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="67" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="73" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6254,9 +6254,9 @@
                     </Expressions>
                     <Compare expression="rule447">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="193" width="450" height="121">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="186" width="450" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="81" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="90" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6267,9 +6267,9 @@
                     </Expressions>
                     <Compare expression="rule448">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="204" width="400" height="105">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="199" width="400" height="115">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="70" color="[CONFIGURATION.ink.2]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="77" color="[CONFIGURATION.ink.2]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6280,9 +6280,9 @@
                     </Expressions>
                     <Compare expression="rule449">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="162" width="450" height="102">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="157" width="450" height="112">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="68" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="75" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6310,9 +6310,9 @@
                     </Expressions>
                     <Compare expression="rule451">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="163" width="444" height="105">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="158" width="444" height="115">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="70" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="77" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6323,9 +6323,9 @@
                     </Expressions>
                     <Compare expression="rule452">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="151" width="450" height="115">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="145" width="450" height="127">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="77" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="85" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6336,9 +6336,9 @@
                     </Expressions>
                     <Compare expression="rule453">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="214" width="420" height="97">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="208" width="420" height="108">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="65" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="72" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6361,9 +6361,9 @@
                     </Expressions>
                     <Compare expression="rule455">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="155" width="450" height="126">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="149" width="450" height="138">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="84" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="92" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6374,9 +6374,9 @@
                     </Expressions>
                     <Compare expression="rule456">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="155" width="450" height="102">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="150" width="450" height="112">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="68" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="75" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6387,9 +6387,9 @@
                     </Expressions>
                     <Compare expression="rule457">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="203" width="450" height="111">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="197" width="450" height="123">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="74" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="82" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6400,9 +6400,9 @@
                     </Expressions>
                     <Compare expression="rule458">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="230" width="450" height="90">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="226" width="450" height="99">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="60" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="66" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6464,9 +6464,9 @@
                     </Expressions>
                     <Compare expression="rule462">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="233" width="450" height="82">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="229" width="450" height="90">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="55" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="60" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6477,9 +6477,9 @@
                     </Expressions>
                     <Compare expression="rule463">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="168" width="450" height="108">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="163" width="450" height="118">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="72" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="79" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6490,9 +6490,9 @@
                     </Expressions>
                     <Compare expression="rule464">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="125" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="119" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6503,9 +6503,9 @@
                     </Expressions>
                     <Compare expression="rule465">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="158" width="450" height="129">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="152" width="450" height="141">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="86" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="94" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6516,9 +6516,9 @@
                     </Expressions>
                     <Compare expression="rule466">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="216" width="450" height="100">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="212" width="450" height="109">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="67" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="73" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6529,9 +6529,9 @@
                     </Expressions>
                     <Compare expression="rule467">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="106">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="148" width="450" height="117">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="71" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="78" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6561,9 +6561,9 @@
                     </Expressions>
                     <Compare expression="rule469">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="149" width="450" height="138">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="142" width="450" height="153">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="92" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="102" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6591,9 +6591,9 @@
                     </Expressions>
                     <Compare expression="rule471">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="123" width="450" height="112">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="117" width="450" height="124">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="75" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="83" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6604,9 +6604,9 @@
                     </Expressions>
                     <Compare expression="rule472">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="115" width="450" height="97">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="109" width="450" height="108">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="65" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="72" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6617,9 +6617,9 @@
                     </Expressions>
                     <Compare expression="rule473">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="175" width="450" height="100">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="171" width="450" height="109">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="67" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="73" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6630,9 +6630,9 @@
                     </Expressions>
                     <Compare expression="rule474">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="123" width="450" height="118">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="118" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="79" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6643,9 +6643,9 @@
                     </Expressions>
                     <Compare expression="rule475">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="138" width="450" height="141">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="131" width="450" height="154">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="94" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="103" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6656,9 +6656,9 @@
                     </Expressions>
                     <Compare expression="rule476">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="121" width="450" height="105">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="116" width="450" height="115">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="70" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="77" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6669,9 +6669,9 @@
                     </Expressions>
                     <Compare expression="rule477">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="117" width="450" height="100">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="113" width="450" height="109">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="67" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="73" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6682,9 +6682,9 @@
                     </Expressions>
                     <Compare expression="rule478">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="193" width="450" height="121">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="186" width="450" height="135">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="81" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="90" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6695,9 +6695,9 @@
                     </Expressions>
                     <Compare expression="rule479">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="204" width="400" height="105">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="199" width="400" height="115">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="70" color="[CONFIGURATION.ink.2]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="77" color="[CONFIGURATION.ink.2]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6708,9 +6708,9 @@
                     </Expressions>
                     <Compare expression="rule480">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="162" width="450" height="102">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="157" width="450" height="112">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="68" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="75" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6738,9 +6738,9 @@
                     </Expressions>
                     <Compare expression="rule482">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="163" width="444" height="105">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="158" width="444" height="115">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="70" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="77" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6751,9 +6751,9 @@
                     </Expressions>
                     <Compare expression="rule483">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="151" width="450" height="115">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="145" width="450" height="127">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="77" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="85" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6764,9 +6764,9 @@
                     </Expressions>
                     <Compare expression="rule484">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="214" width="420" height="97">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="208" width="420" height="108">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="65" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="72" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6789,9 +6789,9 @@
                     </Expressions>
                     <Compare expression="rule486">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="155" width="450" height="126">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="149" width="450" height="138">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="84" color="[CONFIGURATION.ink.3]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="92" color="[CONFIGURATION.ink.3]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6802,9 +6802,9 @@
                     </Expressions>
                     <Compare expression="rule487">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="155" width="450" height="102">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="150" width="450" height="112">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="68" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="75" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6815,9 +6815,9 @@
                     </Expressions>
                     <Compare expression="rule488">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="203" width="450" height="111">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="197" width="450" height="123">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="74" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="82" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6828,9 +6828,9 @@
                     </Expressions>
                     <Compare expression="rule489">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="230" width="450" height="90">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="226" width="450" height="99">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="60" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="66" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6892,9 +6892,9 @@
                     </Expressions>
                     <Compare expression="rule493">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="233" width="450" height="82">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="229" width="450" height="90">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="55" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="60" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6905,9 +6905,9 @@
                     </Expressions>
                     <Compare expression="rule494">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="168" width="450" height="108">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="163" width="450" height="118">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="72" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="79" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6918,9 +6918,9 @@
                     </Expressions>
                     <Compare expression="rule495">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="125" width="450" height="117">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="119" width="450" height="129">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="78" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="86" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6931,9 +6931,9 @@
                     </Expressions>
                     <Compare expression="rule496">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="158" width="450" height="129">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="152" width="450" height="141">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="86" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="94" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6944,9 +6944,9 @@
                     </Expressions>
                     <Compare expression="rule497">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="216" width="450" height="100">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="212" width="450" height="109">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="67" color="[CONFIGURATION.ink.0]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="73" color="[CONFIGURATION.ink.0]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>
@@ -6957,9 +6957,9 @@
                     </Expressions>
                     <Compare expression="rule498">
                       <DigitalClock x="0" y="0" width="450" height="450">
-                        <TimeText format="hh:mm" align="CENTER" x="0" y="153" width="450" height="106">
+                        <TimeText format="hh:mm" align="CENTER" x="0" y="148" width="450" height="117">
                           <Variant mode="AMBIENT" target="alpha" value="68" />
-                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="71" color="[CONFIGURATION.ink.4]" />
+                          <Font family="SYNC_TO_DEVICE" weight="BOLD" width="CONDENSED" size="78" color="[CONFIGURATION.ink.4]" />
                         </TimeText>
                       </DigitalClock>
                     </Compare>

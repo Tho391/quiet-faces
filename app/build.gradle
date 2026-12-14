@@ -5,7 +5,11 @@ plugins {
 android {
     namespace = 'dev.quietfaces.watch'
     compileSdk = 36
+    if (project.hasProperty('pushResources')) {
+        sourceSets.main.res.setSrcDirs([project.property('pushResources')])
+    }
     defaultConfig {
+        if (project.hasProperty('pushFace')) { applicationId "dev.quietfaces.phone.watchfacepush.${project.findProperty('pushStyle') ?: 'studio'}" }
         minSdk = 33
         targetSdk = 36
         versionCode = 5

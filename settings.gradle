@@ -3,3 +3,7 @@ dependencyResolutionManagement { repositories { google(); mavenCentral() } }
 rootProject.name = 'Quiet Faces'
 include ':app'
 include ':routes'
+
+include ':phone'
+
+include ':bridge'

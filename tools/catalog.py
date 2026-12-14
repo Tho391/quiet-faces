@@ -15,7 +15,7 @@ collections = [
 
 
 def line(y, size, ink=0, x=225):
-    return [("hh:mm", x, y, size, ink)]
+    return [("hh:mm", x, y, min(round(size * 1.1), 120), ink)]
 
 
 faces = [
