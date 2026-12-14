@@ -63,4 +63,6 @@ To regenerate the artwork on macOS, install Pillow and run `python3 tools/faces.
 
 Auto night mode uses local time from 18:00 to 06:00. Motorcycle mode is switched manually in Customize. The top of the face leaves room for Samsung's mode indicator.
 
-This repository is shared as a personal showcase. No license has been selected yet.
+## Permission to use
+
+This repository is a public showcase. All rights are reserved. Contact [@Tho391](https://github.com/Tho391) for written permission before using, modifying, or distributing project materials. See [LICENSE](LICENSE). Third-party components retain their own license terms.
