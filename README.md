@@ -48,6 +48,17 @@ To browse faces on your phone and push individual designs to the watch, first ge
 
 Install `bridge-debug.apk` on the watch and `phone-debug.apk` on the phone using the same signing certificate.
 
+<table>
+  <tr>
+    <td align="center"><img src="review/PhoneGallery.png" alt="Quiet Faces phone gallery" width="280" /></td>
+    <td align="center"><img src="review/PhoneDetail.png" alt="Quiet Faces phone detail with Galaxy Watch5 Pro preview" width="280" /></td>
+  </tr>
+  <tr>
+    <td align="center">Collection gallery with Watch5 Pro frames</td>
+    <td align="center">Face details &amp; appearance selector</td>
+  </tr>
+</table>
+
 ## Project structure
 
 - `app/` — Resource-only Wear OS Watch Face Format package with all 30 selectable styles (`app/src/main/res/raw/watchface.xml`, drawables, strings, and watch face metadata).
