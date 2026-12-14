@@ -1,0 +1,193 @@
+<WatchFace width="450" height="450">
+  <UserConfigurations>
+    <ListConfiguration id="style" displayName="style_label" defaultValue="3" icon="icon_mint">
+      </ListConfiguration>
+    <ListConfiguration id="typeface" displayName="font_label" defaultValue="0" icon="font_sample_0">
+      <ListOption id="0" displayName="font_0" icon="font_sample_0" screenReaderText="font_0" />
+      <ListOption id="1" displayName="font_1" icon="font_sample_1" screenReaderText="font_1" />
+      <ListOption id="2" displayName="font_2" icon="font_sample_2" screenReaderText="font_2" />
+      <ListOption id="3" displayName="font_3" icon="font_sample_3" screenReaderText="font_3" />
+    </ListConfiguration>
+    <ColorConfiguration id="ink" displayName="time_color_label" defaultValue="0" icon="choice_ink">
+      <ColorOption id="0" displayName="palette_0" colors="#F4F5F6 #FF9855 #78DBFF #E5FF59 #FFCB55" icon="choice_0" />
+      <ColorOption id="1" displayName="palette_1" colors="#FFFFFF #FFFFFF #FFFFFF #FFFFFF #FFFFFF" icon="choice_1" />
+      <ColorOption id="2" displayName="palette_2" colors="#FFD054 #FFD054 #FFD054 #FFD054 #FFD054" icon="choice_2" />
+      <ColorOption id="3" displayName="palette_3" colors="#78E5FF #78E5FF #78E5FF #78E5FF #78E5FF" icon="choice_3" />
+      <ColorOption id="4" displayName="palette_4" colors="#BCFF77 #BCFF77 #BCFF77 #BCFF77 #BCFF77" icon="choice_4" />
+      <ColorOption id="5" displayName="palette_5" colors="#FF8972 #FF8972 #FF8972 #FF8972 #FF8972" icon="choice_5" />
+      <ColorOption id="6" displayName="palette_6" colors="#FFCBE0 #FFCBE0 #FFCBE0 #FFCBE0 #FFCBE0" icon="choice_6" />
+    </ColorConfiguration>
+    <BooleanConfiguration id="ride" displayName="ride_setting" defaultValue="FALSE" icon="choice_ride" />
+    <BooleanConfiguration id="night" displayName="night_setting" defaultValue="TRUE" icon="choice_night" />
+    </UserConfigurations>
+  <Scene backgroundColor="#000000">
+    <ComplicationSlot x="135" y="69" width="180" height="66" slotId="1" displayName="slot_0" supportedTypes="SHORT_TEXT MONOCHROMATIC_IMAGE SMALL_IMAGE EMPTY" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="DAY_AND_DATE" defaultSystemProviderType="SHORT_TEXT" />
+      <BoundingRoundBox x="0" y="0" width="180" height="66" cornerRadius="35" />
+      <Complication type="SHORT_TEXT">
+        <Group name="slot0SHORT_TEXT" x="0" y="0" width="180" height="66">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage x="0" y="0" width="180" height="66">
+            <Image resource="slot_ground" />
+          </PartImage>
+          <PartText x="0" y="8" width="180" height="50">
+            <Text align="CENTER">
+              <Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFF">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Group name="slot0MONOCHROMATIC_IMAGE" x="0" y="0" width="180" height="66">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage x="0" y="0" width="180" height="66">
+            <Image resource="slot_ground" />
+          </PartImage>
+          <PartImage x="67" y="10" width="46" height="46">
+            <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+          </PartImage>
+        </Group>
+      </Complication>
+      <Complication type="SMALL_IMAGE">
+        <Group name="slot0SMALL_IMAGE" x="0" y="0" width="180" height="66">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage x="0" y="0" width="180" height="66">
+            <Image resource="slot_ground" />
+          </PartImage>
+          <PartImage x="67" y="10" width="46" height="46">
+            <Image resource="[COMPLICATION.SMALL_IMAGE]" />
+          </PartImage>
+        </Group>
+      </Complication>
+      <Complication type="EMPTY" />
+    </ComplicationSlot>
+    <ComplicationSlot x="171" y="309" width="108" height="66" slotId="2" displayName="slot_1" supportedTypes="SHORT_TEXT MONOCHROMATIC_IMAGE SMALL_IMAGE EMPTY" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="WATCH_BATTERY" defaultSystemProviderType="SHORT_TEXT" />
+      <BoundingRoundBox x="0" y="0" width="108" height="66" cornerRadius="35" />
+      <Complication type="SHORT_TEXT">
+        <Group name="slot1SHORT_TEXT" x="0" y="0" width="108" height="66">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage x="0" y="0" width="108" height="66">
+            <Image resource="slot_ground" />
+          </PartImage>
+          <PartText x="0" y="8" width="108" height="50">
+            <Text align="CENTER">
+              <Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFF">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Group name="slot1MONOCHROMATIC_IMAGE" x="0" y="0" width="108" height="66">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage x="0" y="0" width="108" height="66">
+            <Image resource="slot_ground" />
+          </PartImage>
+          <PartImage x="31" y="10" width="46" height="46">
+            <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+          </PartImage>
+        </Group>
+      </Complication>
+      <Complication type="SMALL_IMAGE">
+        <Group name="slot1SMALL_IMAGE" x="0" y="0" width="108" height="66">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage x="0" y="0" width="108" height="66">
+            <Image resource="slot_ground" />
+          </PartImage>
+          <PartImage x="31" y="10" width="46" height="46">
+            <Image resource="[COMPLICATION.SMALL_IMAGE]" />
+          </PartImage>
+        </Group>
+      </Complication>
+      <Complication type="EMPTY" />
+    </ComplicationSlot>
+    <ComplicationSlot x="58" y="304" width="108" height="66" slotId="3" displayName="slot_2" supportedTypes="SHORT_TEXT MONOCHROMATIC_IMAGE SMALL_IMAGE EMPTY" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <BoundingRoundBox x="0" y="0" width="108" height="66" cornerRadius="35" />
+      <Complication type="SHORT_TEXT">
+        <Group name="slot1SHORT_TEXT" x="0" y="0" width="108" height="66">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage x="0" y="0" width="108" height="66">
+            <Image resource="slot_ground" />
+          </PartImage>
+          <PartText x="0" y="8" width="108" height="50">
+            <Text align="CENTER">
+              <Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFF">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Group name="slot1MONOCHROMATIC_IMAGE" x="0" y="0" width="108" height="66">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage x="0" y="0" width="108" height="66">
+            <Image resource="slot_ground" />
+          </PartImage>
+          <PartImage x="31" y="10" width="46" height="46">
+            <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+          </PartImage>
+        </Group>
+      </Complication>
+      <Complication type="SMALL_IMAGE">
+        <Group name="slot1SMALL_IMAGE" x="0" y="0" width="108" height="66">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage x="0" y="0" width="108" height="66">
+            <Image resource="slot_ground" />
+          </PartImage>
+          <PartImage x="31" y="10" width="46" height="46">
+            <Image resource="[COMPLICATION.SMALL_IMAGE]" />
+          </PartImage>
+        </Group>
+      </Complication>
+      <Complication type="EMPTY" />
+    </ComplicationSlot>
+    <ComplicationSlot x="284" y="304" width="108" height="66" slotId="4" displayName="slot_3" supportedTypes="SHORT_TEXT MONOCHROMATIC_IMAGE SMALL_IMAGE EMPTY" isCustomizable="TRUE">
+      <DefaultProviderPolicy defaultSystemProvider="EMPTY" defaultSystemProviderType="EMPTY" />
+      <BoundingRoundBox x="0" y="0" width="108" height="66" cornerRadius="35" />
+      <Complication type="SHORT_TEXT">
+        <Group name="slot1SHORT_TEXT" x="0" y="0" width="108" height="66">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage x="0" y="0" width="108" height="66">
+            <Image resource="slot_ground" />
+          </PartImage>
+          <PartText x="0" y="8" width="108" height="50">
+            <Text align="CENTER">
+              <Font family="SYNC_TO_DEVICE" size="24" color="#FFFFFF">
+                <Template>%s<Parameter expression="[COMPLICATION.TEXT]" /></Template>
+              </Font>
+            </Text>
+          </PartText>
+        </Group>
+      </Complication>
+      <Complication type="MONOCHROMATIC_IMAGE">
+        <Group name="slot1MONOCHROMATIC_IMAGE" x="0" y="0" width="108" height="66">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage x="0" y="0" width="108" height="66">
+            <Image resource="slot_ground" />
+          </PartImage>
+          <PartImage x="31" y="10" width="46" height="46">
+            <Image resource="[COMPLICATION.MONOCHROMATIC_IMAGE]" />
+          </PartImage>
+        </Group>
+      </Complication>
+      <Complication type="SMALL_IMAGE">
+        <Group name="slot1SMALL_IMAGE" x="0" y="0" width="108" height="66">
+          <Variant mode="AMBIENT" target="alpha" value="0" />
+          <PartImage x="0" y="0" width="108" height="66">
+            <Image resource="slot_ground" />
+          </PartImage>
+          <PartImage x="31" y="10" width="46" height="46">
+            <Image resource="[COMPLICATION.SMALL_IMAGE]" />
+          </PartImage>
+        </Group>
+      </Complication>
+      <Complication type="EMPTY" />
+    </ComplicationSlot>
+  </Scene>
+</WatchFace>

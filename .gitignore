@@ -11,3 +11,6 @@ new-faces.png
 ride.png
 .DS_Store
 watch5-*.png
+
+private/
+__pycache__/

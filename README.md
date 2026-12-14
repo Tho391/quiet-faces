@@ -1,26 +1,20 @@
-# Quiet Faces
+# Quiet Faces · Watch Face Studio 3.0
 
-**18 digital watch faces, built with AI and tested on a Galaxy Watch5 Pro.**
+**Time. Function. Emotion.**
 
-Quiet Faces is a personal Wear OS experiment in designing, building, and testing a watch face through conversation. It brings together original artwork, Watch Face Format, a small navigation companion, and repeated checks on a real watch.
+30 Signature Faces. Infinite Personalities. Designed for Endurance.
 
-![Nine classic designs](faces.png)
+[Review the collection](review/Studio.png) · [Feature matrix and testing](STUDIO.md) · [Monochrome](review/Monochrome.png)
 
-![Nine personal designs](personal.png)
+![All 30 XML layout previews with sample data](review/Overview.png)
 
-## What it does
+One resource-only Wear OS watch face with 30 selectable styles, including a two-hand analog dial. The collection targets the black Galaxy Watch5 Pro. These images use sample data and approximate fonts. Version 3.0 has been installed on a Galaxy Watch5 Pro. Full on-watch validation remains outstanding.
 
-- 18 digital styles with black backgrounds and static artwork
-- Four complication slots, four time layouts, and seven color palettes
-- Optional amber night palette and a larger motorcycle clock
-- Dimmed time-only always-on display
-- Quiet Routes, a separate watch app that stores three destinations and opens Google Maps
-
-This is an experiment, not a battery benchmark. Battery life has not been measured. The optional remaining-hours display uses a fixed approximation based on one watch reading. GPS navigation and changing usage can make it inaccurate.
+Long-press Quiet Faces and open **Customize → Studio · style**. The editor lists styles 01–30 in collection order. Try Stack for large digits, Stealth for a bare clock, or Reserve for charge status. Motorcycle mode replaces the center with a large digital clock. Tapping the clock has no action.
 
 ## Getting started
 
-You need JDK 17, Android SDK 36, platform tools, and a Wear OS 4 or newer watch. These builds were tested on a Samsung Galaxy Watch5 Pro. Set `ANDROID_HOME` or configure the SDK in Android Studio.
+You need JDK 17, Android SDK 36, platform tools, and a Wear OS 4 or newer watch. Set `ANDROID_HOME` or configure the SDK in Android Studio.
 
 ```bash
 ./gradlew assembleDebug
@@ -34,34 +28,27 @@ adb connect WATCH_IP:DEBUG_PORT
 adb devices -l
 ```
 
-The pairing and debug ports differ. Install both packages with the watch selected in ADB.
+The pairing and debug ports differ. Install the watch face with the watch selected in ADB.
 
 ```bash
-./gradlew :app:installDebug :routes:installDebug
+./gradlew :app:installDebug
 ```
 
-The APKs are built under `app/build/outputs/apk/debug/` and `routes/build/outputs/apk/debug/`. Long-press the current watch face, add Quiet Faces, and choose **Customize** to select a style, font, color, or complication.
+The watch face APK is built under `app/build/outputs/apk/debug/`. Long-press the current watch face, add Quiet Faces, and choose **Customize** to select a style, font, color, or complication.
 
-Tap the clock to open Quiet Routes. Tap an empty destination to save an address. Tap a saved destination to open it in Maps, or long-press to edit it. Destinations are stored locally and sent to Google Maps when selected. Set up destinations while parked. Navigation and route confirmation depend on Maps.
+To install the optional Quiet Routes app, run `./gradlew :routes:installDebug`, then open it from the watch app list. Tap an empty destination to save an address. Tap a saved destination to open it in Maps, or long-press to edit it. Destinations are stored locally and sent to Google Maps when selected. Set up destinations while parked. Navigation and route confirmation depend on Maps.
 
-## How it was made
+## Rebuild the studio
 
-This project was built collaboratively with Codex through iterative prompts, generated artwork, on-device screenshots, and debugging. Its 18 designs include visual nods to mobile development, tactical games, sci-fi, and comics. The face is a resource-only Watch Face Format v1 package. Quiet Routes is a separate Android app.
+The checked-in XML and assets build directly. To change layouts on macOS with Python 3 and Pillow, edit the catalog or generator, then run from the root.
 
-The watch editor previews and shared customization controls have been tested on a Galaxy Watch5 Pro. Phone-side Galaxy Wearable previews, real-world battery use, and every possible combination of styles and complication providers have not been fully verified.
+```bash
+python3 tools/faces.py
+python3 tools/check_studio.py
+./gradlew assembleDebug lint test
+```
 
-## Project structure
-
-- `app/` contains the watch face, artwork, and customization definitions
-- `routes/` contains the optional destination picker
-- `tools/faces.py` generates the face definitions, artwork, and previews
-- `faces.png` and `personal.png` show the two design collections
-
-To regenerate the artwork on macOS, install Pillow and run `python3 tools/faces.py`. The script uses the macOS Arial fonts. Build artifacts are generated locally and are excluded from the repository.
-
-## Notes
-
-Auto night mode uses local time from 18:00 to 06:00. Motorcycle mode is switched manually in Customize. The top of the face leaves room for Samsung's mode indicator.
+The review renderer reads the generated XML and uses the macOS supplemental fonts. See [the report](STUDIO.md) for data sources, private image handling, previous style IDs, limitations and the physical test checklist.
 
 ## Permission to use
 
