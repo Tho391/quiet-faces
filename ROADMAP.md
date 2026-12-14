@@ -1,10 +1,56 @@
 # Future Roadmap — Quiet Faces Phone & Watch Companion
 
-This plan covers two main upgrades (plus an optional third phase) so adding new watch faces and shipping app updates no longer require manually rebuilding and sideloading both `:phone` and `:bridge` via ADB:
+This plan covers the next batch of companion UX improvements (**Phase 0**) followed by the architectural upgrades (**Phases 1–3**) so adding new watch faces and shipping app updates no longer require manually rebuilding and sideloading both `:phone` and `:bridge` via ADB:
 
+0. **Phase 0 (Next Up) — Companion UX & Watch Control Features**: Live Watch Status & Installed Face Indicator, Recent / Quick-Switch Bar, AOD Preview Toggle, Remote "Activate on Watch" Button, and Style Filters Beyond Collections.
 1. **Phase 1 — Thin Watch Bridge (`ChannelClient` APK streaming)**: Update **only `:phone`** when adding or editing watch faces; `:bridge` becomes a tiny one-time install on the watch.
 2. **Phase 2 — In-App Self-Update via GitHub Releases**: Let `:phone` check `Tho391/quiet-faces` GitHub Releases, download a signed APK, verify its SHA-256 checksum, and launch the Android installer.
-3. **Phase 3 (Optional) — Over-the-Air Face Catalog**: Fetch new watch face previews and Push packages directly from GitHub Releases so new faces require **zero** APK updates on either device.
+3. **Phase 3 (Optional) — Sharded & Multi-Source Face Catalog**: Fetch new watch face packs and Push packages lazily from multiple GitHub Release / HTTPS JSON links so new faces require **zero** APK updates on either device.
+
+---
+
+## Phase 0 (Next Up) — Companion UX & Watch Control Features
+
+### 1. Live Watch Status & Installed Face Indicator
+- **`:bridge` (`bridge/src/main/java/dev/quietfaces/phone/FaceReceiver.kt`)**:
+  - Handle `/quietfaces/status` in `onMessageReceived`: query `WatchFacePushManagerFactory.createWatchFacePushManager(this).listWatchFaces().installedWatchFaceDetails.firstOrNull()`, extract the installed face ID via `packageName.substringAfterLast('.')`, and reply on `/quietfaces/status_result`.
+- **`:phone` (`phone/src/main/java/dev/quietfaces/phone/MainActivity.java`)**:
+  - Call `queryWatchStatus()` in `onStart()` and when tapping the status pill: check `Wearable.getNodeClient(this).getConnectedNodes()` and send `/quietfaces/status` when 1 watch is connected.
+  - Render a compact **Watch Status Pill** below the gallery header showing a live dot (mint = connected, amber = checking / multiple, grey = disconnected), watch `displayName`, and formatted installed face (e.g. `Galaxy Watch5 Pro · Stack · Ice`).
+  - Highlight the matching gallery card with a mint `"ON WATCH"` badge and pre-select its installed appearance when opening details.
+  - Parse `"Installed <id>..."` from `/quietfaces/result` so the status pill and `"ON WATCH"` badge update immediately after pushing.
+
+### 2. Recent / Quick-Switch Bar
+- **`:phone` (`MainActivity.java`)**:
+  - Persist up to 5 recent face IDs in `SharedPreferences` (`"recent_faces"`), seeded from `installedFaceId` if empty and updated on every successful push.
+  - Render a compact horizontal **`RECENTLY PUSHED`** strip above the face count (hidden when empty). Each pill shows a `24dp` circular thumbnail (`looks/<id>.png`) + formatted name (`Stack · Ice`); tapping opens `showFace(name, index, suffix)` directly with that appearance pre-selected.
+
+### 3. AOD (Always-On Display) Preview Toggle
+- **`:phone` (`phone/src/main/java/dev/quietfaces/phone/Watch5ProPreview.java`)**:
+  - Add `setAodMode(boolean enabled)` applying a `ColorMatrixColorFilter` (saturation `0.22f`, RGB scale `0.52f`) to `screenView` and `backScreenView`, dimming screen alpha to `0.88f` (`200ms`), and suppressing the bright sapphire glass glare in `dispatchDraw`.
+- **`:phone` (`MainActivity.java`)**:
+  - Add a segmented **`Active` | `AOD`** toggle pill inside the Watch5 Pro showcase card on the detail screen, updating both `hero.setAodMode(isAod)` and the preview caption (`"Galaxy Watch5 Pro · Active display"` vs `"Galaxy Watch5 Pro · Always-On Display"`).
+
+### 4. Remote "Activate on Watch" Button
+- **`:bridge` (`FaceReceiver.kt`)**:
+  - Handle `/quietfaces/activate`: if `com.google.wear.permission.SET_PUSHED_WATCH_FACE_AS_ACTIVE` is granted, call `manager.setWatchFaceAsActive(face.slotId)` and reply on `/quietfaces/result` with `"Activated <id> on your watch."` (or `"Send a face from the phone first."` if empty).
+  - If permission is missing or activation throws, launch `BridgeActivity` (`FLAG_ACTIVITY_NEW_TASK | FLAG_ACTIVITY_SINGLE_TOP`) and reply `"Opened Quiet Faces on your watch. Tap Activate face to confirm."`.
+- **`:phone` (`MainActivity.java`)**:
+  - Add a secondary outlined pill button `"Activate on watch"` directly below `"Send to watch"` on the detail screen, sending `/quietfaces/activate` via `MessageClient`.
+
+### 5. Style Filters Beyond Collections
+- **`:phone` (`MainActivity.java`)**:
+  - Add a compact secondary horizontal style-chip row below the collection chips with `All styles`, `Big Digits`, `Minimal`, `Data-Rich`, and `Analog` mapped from `tools/catalog.py`:
+    - **Big Digits**: `Stack`, `Monolith`, `Kinetic`, `Fragment`, `Mint`, `Titan`, `Noir`, `Beacon`, `Retro`
+    - **Minimal**: `Stealth`, `Noir`, `Eclipse`, `Solace`, `Focus`, `Reverie`, `Canvas`, `Prism`
+    - **Data-Rich**: `Agenda`, `Endurance`, `Reserve`, `Pulse`, `Momentum`, `Apex`, `Atmos`, `Meridian`, `Beacon`, `Terminal`, `Matrix`, `Chronicle`, `Rhythm`, `Astral`
+    - **Analog**: `Heritage`
+  - Combine `query` + `collection` + `styleFilter` in `render(...)`.
+
+### Phase 0 Verification Checklist
+- Run `./gradlew :phone:assembleDebug :phone:lint :bridge:assembleDebug :bridge:lint` (0 errors, 0 lint issues).
+- Install `:phone` on Galaxy A36 and `:bridge` on Galaxy Watch5 Pro.
+- Verify live watch status + `"ON WATCH"` badge on launch, `RECENTLY PUSHED` quick-switch strip, style filter chips, `Active` / `AOD` toggle, and `"Activate on watch"` end-to-end.
 
 ---
 
